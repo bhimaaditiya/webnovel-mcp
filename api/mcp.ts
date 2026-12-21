@@ -21,7 +21,7 @@ const handler = createMcpHandler((server) => {
             "Do not provide account passwords or OTP codes to this server."
           ].join("\n")
         }
-      ])
+      ]
     })
   );
 
